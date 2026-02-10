@@ -23,8 +23,10 @@ export class CardTextureGenerator {
     ctx.translate(this.width, 0);
     ctx.scale(-1, 1);
 
-    // No background or gradient - fully transparent to show grid
-    // No card border - sphere wireframe provides grid lines
+    // Draw card border with 20% opacity white
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.2)';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(2, 2, this.width - 4, this.height - 4);
     
     // Draw text overlay
     this.drawTextOverlay(ctx, project, category);
@@ -34,13 +36,6 @@ export class CardTextureGenerator {
     texture.needsUpdate = true;
 
     return texture;
-  }
-
-  drawCardBorder(ctx) {
-    // Draw white border to define card boundaries (2x2 grid cells)
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.6)';
-    ctx.lineWidth = 3;
-    ctx.strokeRect(2, 2, this.width - 4, this.height - 4);
   }
 
   drawTextOverlay(ctx, project, category) {
