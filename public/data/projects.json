@@ -1,0 +1,395 @@
+{
+  "projects": [
+    {
+      "id": "project-001",
+      "title": "Immersive Brand Experience",
+      "client": "TechCo Inc.",
+      "category": "web",
+      "featured": true,
+      "date": "2026-01-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=TechCo+Web",
+        "alt": "TechCo website homepage"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=TechCo+Immersive+Brand",
+        "tagline": "Reimagining digital presence for the AI age",
+        "description": "A comprehensive digital transformation project that elevated TechCo's online presence through cutting-edge 3D web experiences and interactive storytelling.",
+        "challenge": "TechCo needed to stand out in a crowded market and communicate their innovative AI solutions in an engaging, memorable way that would resonate with enterprise decision-makers.",
+        "solution": "We created an immersive 3D web experience that brings their technology to life through interactive visualizations, seamless animations, and intuitive user journeys that make complex concepts accessible.",
+        "results": [
+          "150% increase in user engagement",
+          "2.5min average session duration",
+          "Featured on Awwwards Site of the Day",
+          "40% increase in qualified leads"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Homepage", "caption": "Homepage hero" },
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Product", "caption": "Product showcase" },
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Mobile", "caption": "Mobile experience" }
+        ],
+        "metadata": {
+          "year": "2026",
+          "services": ["Web Design", "WebGL Development", "Brand Strategy", "UX Design"],
+          "technologies": ["Three.js", "React", "GSAP", "WebGL Shaders"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    },
+    {
+      "id": "project-002",
+      "title": "Sustainable Fashion Identity",
+      "client": "EcoWear",
+      "category": "branding",
+      "featured": true,
+      "date": "2025-12-10",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=EcoWear+Brand",
+        "alt": "EcoWear brand identity"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=EcoWear+Fashion",
+        "tagline": "Building a brand identity for conscious fashion",
+        "description": "Complete brand identity system for a sustainable fashion startup, including logo design, color palette, typography, and brand guidelines.",
+        "challenge": "Create a visual identity that communicates both premium quality and environmental responsibility without appearing preachy or cheap.",
+        "solution": "We developed a sophisticated, minimalist brand system using earth tones and organic shapes, paired with clean typography that conveys both elegance and authenticity.",
+        "results": [
+          "90% positive brand recognition in user testing",
+          "Featured in Brand New showcase",
+          "200% increase in social media engagement",
+          "Successful seed funding round"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Logo", "caption": "Logo variations" },
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Applications", "caption": "Brand applications" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Brand Strategy", "Logo Design", "Visual Identity", "Brand Guidelines"],
+          "technologies": ["Illustrator", "Figma", "After Effects"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    },
+    {
+      "id": "project-003",
+      "title": "Product Launch Animation",
+      "client": "Velocity Motors",
+      "category": "motion",
+      "featured": false,
+      "date": "2025-11-22",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=Velocity+Motion",
+        "alt": "Velocity Motors animation"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Velocity+Motors",
+        "tagline": "High-octane motion design for electric vehicle launch",
+        "description": "60-second hero animation for the launch of Velocity's first fully electric sports car, combining 3D renders with dynamic typography.",
+        "challenge": "Capture the speed, innovation, and sustainability of electric vehicles in a way that appeals to performance car enthusiasts.",
+        "solution": "Created a high-energy motion piece that seamlessly blends photo-real 3D car renders with kinetic typography and electric-themed visual effects.",
+        "results": [
+          "10M+ views across platforms",
+          "Featured in Motion Design Awards",
+          "Contributed to 5,000 pre-orders in first week"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Opening", "caption": "Opening sequence" },
+          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Frames", "caption": "Key frames" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Motion Design", "3D Animation", "Sound Design"],
+          "technologies": ["Cinema 4D", "After Effects", "Octane Render"]
+        },
+        "links": {
+          "live": null,
+          "github": null,
+          "video": "https://vimeo.com/example"
+        }
+      }
+    },
+    {
+      "id": "project-004",
+      "title": "Interactive Museum Experience",
+      "client": "Modern Art Museum",
+      "category": "3d",
+      "featured": true,
+      "date": "2025-10-05",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Museum+3D",
+        "alt": "Museum interactive installation"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Museum+Interactive",
+        "tagline": "Bringing art to life through interactive technology",
+        "description": "Large-scale interactive installation that allows museum visitors to explore artwork in 3D space using gesture controls and spatial audio.",
+        "challenge": "Make classical art more accessible and engaging for younger audiences while respecting the integrity of the original works.",
+        "solution": "Built a gesture-controlled 3D interface where visitors can navigate through high-resolution scans of paintings, revealing hidden details and artistic techniques.",
+        "results": [
+          "300% increase in exhibit engagement time",
+          "95% positive visitor feedback",
+          "Permanent installation approved",
+          "Award for Digital Innovation in Museums"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Installation", "caption": "Installation view" },
+          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Interaction", "caption": "User interaction" },
+          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Detail", "caption": "Detail exploration" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["3D Development", "UX Design", "Spatial Audio", "Hardware Integration"],
+          "technologies": ["Unity", "Kinect SDK", "Custom Hardware", "Spatial Audio"]
+        },
+        "links": {
+          "live": null,
+          "github": null,
+          "video": "https://vimeo.com/example"
+        }
+      }
+    },
+    {
+      "id": "project-005",
+      "title": "E-commerce Platform Redesign",
+      "client": "Luxe Boutique",
+      "category": "web",
+      "featured": false,
+      "date": "2025-09-18",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=Luxe+Web",
+        "alt": "Luxe Boutique website"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Luxe+Boutique",
+        "tagline": "Premium shopping experience for luxury fashion",
+        "description": "Complete redesign of e-commerce platform focusing on premium user experience, smooth animations, and conversion optimization.",
+        "challenge": "Create a shopping experience that matches the luxury of the products while maintaining excellent performance and accessibility.",
+        "solution": "Designed and developed a fast, elegant e-commerce platform with high-quality imagery, smooth micro-interactions, and streamlined checkout.",
+        "results": [
+          "65% increase in conversion rate",
+          "45% decrease in cart abandonment",
+          "Page load time under 2 seconds",
+          "98 Lighthouse performance score"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Listing", "caption": "Product listing" },
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Detail", "caption": "Product detail page" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Web Design", "Frontend Development", "UX Optimization"],
+          "technologies": ["Next.js", "Shopify", "GSAP", "Tailwind CSS"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    },
+    {
+      "id": "project-006",
+      "title": "Corporate Rebrand",
+      "client": "Nexus Financial",
+      "category": "branding",
+      "featured": false,
+      "date": "2025-08-30",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Nexus+Brand",
+        "alt": "Nexus Financial rebrand"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Nexus+Financial",
+        "tagline": "Modernizing a traditional financial institution",
+        "description": "Complete corporate rebrand for a 50-year-old financial services company, bringing their visual identity into the digital age.",
+        "challenge": "Update the brand to appeal to younger clients while maintaining trust and credibility with existing customers.",
+        "solution": "Created a fresh, approachable visual system that balances modern design trends with timeless professionalism.",
+        "results": [
+          "Brand perception improved by 45%",
+          "30% increase in millennial client acquisition",
+          "Successful rollout across 120 branches",
+          "Employee satisfaction with new brand: 92%"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Logo", "caption": "Logo evolution" },
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Collateral", "caption": "Brand collateral" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Brand Strategy", "Visual Identity", "Collateral Design"],
+          "technologies": ["Illustrator", "InDesign", "Figma"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    },
+    {
+      "id": "project-007",
+      "title": "Music Festival Promo",
+      "client": "Soundwave Festival",
+      "category": "motion",
+      "featured": false,
+      "date": "2025-07-12",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=Soundwave",
+        "alt": "Soundwave Festival animation"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Soundwave+Festival",
+        "tagline": "Energetic motion graphics for summer music festival",
+        "description": "Series of promotional videos for annual music festival, featuring dynamic typography, vibrant colors, and artist lineup reveals.",
+        "challenge": "Create shareable social content that captures the energy of live music and drives ticket sales.",
+        "solution": "Developed a flexible motion system with audio-reactive elements, allowing quick creation of multiple video variants.",
+        "results": [
+          "15M+ social media impressions",
+          "Festival sold out 2 weeks early",
+          "120% increase in social engagement",
+          "Content reused for 3 consecutive years"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Promo", "caption": "Main promo" },
+          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Artists", "caption": "Artist reveals" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Motion Design", "Social Media Content", "Audio Design"],
+          "technologies": ["After Effects", "Premiere Pro", "Illustrator"]
+        },
+        "links": {
+          "live": null,
+          "github": null,
+          "video": "https://vimeo.com/example"
+        }
+      }
+    },
+    {
+      "id": "project-008",
+      "title": "VR Training Simulation",
+      "client": "SafetyFirst Industries",
+      "category": "3d",
+      "featured": false,
+      "date": "2025-06-25",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=VR+Training",
+        "alt": "VR training application"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=VR+Simulation",
+        "tagline": "Immersive VR training for industrial safety",
+        "description": "Virtual reality training application for industrial workers, simulating hazardous scenarios in a safe, controlled environment.",
+        "challenge": "Create realistic simulations that effectively train workers while being comfortable to use for extended periods.",
+        "solution": "Built an engaging VR application with photorealistic environments, physics-based interactions, and comprehensive performance tracking.",
+        "results": [
+          "95% knowledge retention vs 60% traditional training",
+          "Zero training-related injuries in pilot program",
+          "Deployed across 50+ facilities",
+          "ROI achieved in 6 months"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Training", "caption": "Training scenario" },
+          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Assessment", "caption": "Assessment module" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["VR Development", "3D Modeling", "UX Design", "Training Design"],
+          "technologies": ["Unity", "Oculus SDK", "Blender", "C#"]
+        },
+        "links": {
+          "live": null,
+          "github": null,
+          "video": "https://vimeo.com/example"
+        }
+      }
+    },
+    {
+      "id": "project-009",
+      "title": "Portfolio Platform",
+      "client": "CreativePro Network",
+      "category": "web",
+      "featured": false,
+      "date": "2025-05-14",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=CreativePro",
+        "alt": "CreativePro platform"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Portfolio+Platform",
+        "tagline": "Professional portfolio platform for creatives",
+        "description": "Web platform that allows creative professionals to build beautiful portfolio websites with no coding required.",
+        "challenge": "Make professional web design accessible to creatives without technical skills, while maintaining design quality.",
+        "solution": "Created an intuitive drag-and-drop builder with professionally designed templates and smart layout algorithms.",
+        "results": [
+          "10,000+ portfolios created in first 3 months",
+          "4.8/5 user satisfaction rating",
+          "Featured in Product Hunt top 5",
+          "85% user retention rate"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Interface", "caption": "Platform interface" },
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Templates", "caption": "Template gallery" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Web Application", "UX Design", "Frontend Development"],
+          "technologies": ["React", "Node.js", "PostgreSQL", "AWS"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    },
+    {
+      "id": "project-010",
+      "title": "Startup Brand Launch",
+      "client": "NexGen AI",
+      "category": "branding",
+      "featured": false,
+      "date": "2025-04-08",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=NexGen+AI",
+        "alt": "NexGen AI brand"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=NexGen+AI+Brand",
+        "tagline": "Building brand identity for AI startup from ground up",
+        "description": "Complete brand development for AI technology startup, from naming and logo design to full brand guidelines and launch materials.",
+        "challenge": "Create a brand that communicates cutting-edge technology while being approachable and trustworthy for enterprise clients.",
+        "solution": "Developed a sophisticated brand system with tech-inspired visuals balanced by human-centric messaging and accessible design.",
+        "results": [
+          "Successfully launched at TechCrunch Disrupt",
+          "$5M seed funding secured",
+          "Featured in Fast Company",
+          "100+ enterprise clients in year one"
+        ],
+        "gallery": [
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Identity", "caption": "Brand identity" },
+          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Marketing", "caption": "Marketing materials" }
+        ],
+        "metadata": {
+          "year": "2025",
+          "services": ["Naming", "Brand Strategy", "Visual Identity", "Launch Campaign"],
+          "technologies": ["Illustrator", "Figma", "Photoshop"]
+        },
+        "links": {
+          "live": "https://example.com",
+          "github": null,
+          "video": null
+        }
+      }
+    }
+  ]
+}
