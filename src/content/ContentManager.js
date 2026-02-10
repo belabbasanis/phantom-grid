@@ -2,6 +2,7 @@ import { CONFIG } from '../config.js';
 import { ProjectCard } from './ProjectCard.js';
 import { positionProjects } from './positioning.js';
 import { AssetLoader } from '../utils/AssetLoader.js';
+import { CardTextureGenerator } from './CardTextureGenerator.js';
 
 export class ContentManager {
   constructor(scene, camera) {
@@ -10,6 +11,8 @@ export class ContentManager {
     this.cards = [];
     this.projects = [];
     this.assetLoader = new AssetLoader();
+    // Canvas dimensions match card aspect ratio (2:1 for 2x2 grid cells)
+    this.textureGenerator = new CardTextureGenerator(1024, 550); // Match 1.86:1 aspect ratio (160:86)
     this.currentFilter = 'all';
   }
 
@@ -74,20 +77,35 @@ export class ContentManager {
       const card = new ProjectCard(project, position, category);
       this.cards.push(card);
       
-      // Temporarily hide cards to test grid navigation
-      card.getMesh().visible = false;
+      // Cards are now visible in front-facing grid
+      card.getMesh().visible = true;
       
       this.scene.add(card.getMesh());
 
-      // Load thumbnail texture - use URL from project data (supports both local and remote URLs)
+      // Create composite texture with image + text overlay
       const thumbnailPath = project.thumbnail?.url || `${CONFIG.paths.assetBase}${project.id}/${CONFIG.paths.thumbnailPath}`;
       
       try {
-        const texture = await this.assetLoader.loadTexture(thumbnailPath);
+        // Generate card texture with integrated text overlay
+        const texture = await this.textureGenerator.createCardTexture(
+          project,
+          category,
+          thumbnailPath
+        );
         card.setTexture(texture);
       } catch (error) {
-        console.warn(`Failed to load texture for ${project.id}:`, error);
-        // Card will display with default color
+        console.warn(`Failed to create texture for ${project.id}:`, error);
+        // Try creating texture without image (text only)
+        try {
+          const fallbackTexture = await this.textureGenerator.createCardTexture(
+            project,
+            category,
+            null
+          );
+          card.setTexture(fallbackTexture);
+        } catch (fallbackError) {
+          console.error(`Failed to create fallback texture for ${project.id}:`, fallbackError);
+        }
       }
 
       // Update progress

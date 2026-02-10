@@ -1,14 +1,6 @@
-// #region agent log
-fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:1',message:'Script loaded',data:{timestamp:new Date().toISOString()},timestamp:Date.now(),runId:'initial',hypothesisId:'C,E'})}).catch(()=>{});
-// #endregion
-
 import './styles/main.css';
 import './styles/ui.css';
 import './styles/modal.css';
-
-// #region agent log
-fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:8',message:'Styles imported',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'D'})}).catch(()=>{});
-// #endregion
 
 import { Scene } from './core/Scene.js';
 import { InvertedSphere } from './core/InvertedSphere.js';
@@ -23,16 +15,8 @@ import { ProjectModal } from './ui/ProjectModal.js';
 import { PerformanceMonitor } from './utils/PerformanceMonitor.js';
 import { prefersReducedMotion } from './utils/helpers.js';
 
-// #region agent log
-fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:24',message:'All imports successful',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'E'})}).catch(()=>{});
-// #endregion
-
 class App {
   constructor() {
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:30',message:'App constructor called',data:{canvasExists:!!document.getElementById('canvas')},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
-    
     this.canvas = document.getElementById('canvas');
     this.isInitialized = false;
     this.animationId = null;
@@ -42,10 +26,6 @@ class App {
 
   async init() {
     try {
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:40',message:'Init started',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
-      
       // Initialize loading screen
       this.loadingScreen = new LoadingScreen();
       
@@ -90,16 +70,8 @@ class App {
         this.performanceMonitor.enable();
       }
       
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:95',message:'Before loadContent',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
-      
       // Load content
       await this.loadContent();
-      
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:102',message:'After loadContent',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
       
       // Setup interactions
       this.setupInteractions();
@@ -110,25 +82,13 @@ class App {
       // Show instructions
       this.instructionsOverlay.show();
       
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:105',message:'Before animate',data:{cardCount:this.contentManager.getCards().length,sceneChildren:this.scene.getScene().children.length},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
-      
       // Start animation loop
       this.isInitialized = true;
       this.animate();
       
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:113',message:'App initialized',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
-      
       console.log('✨ Phantom Grid initialized successfully');
       
     } catch (error) {
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:110',message:'Init error',data:{error:error.message,stack:error.stack},timestamp:Date.now(),runId:'initial',hypothesisId:'C,E'})}).catch(()=>{});
-      // #endregion
-      
       console.error('Error initializing app:', error);
       this.loadingScreen.hide();
       this.showError('Failed to initialize. Please refresh the page.');
@@ -136,36 +96,17 @@ class App {
   }
 
   async loadContent() {
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:125',message:'loadContent started',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
-    
     // Load projects data
     const projects = await this.contentManager.loadProjects();
-    
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:133',message:'Projects loaded',data:{projectCount:projects.length},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
     
     if (projects.length === 0) {
       console.warn('No projects loaded');
     }
     
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:142',message:'Before createCards',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
-    
     // Create cards with progress tracking
     await this.contentManager.createCards((progress) => {
       this.loadingScreen.updateProgress(progress);
-      // #region agent log
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:150',message:'Card progress',data:{progress:progress},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-      // #endregion
     });
-    
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:156',message:'After createCards',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
     
     // Set raycaster intersectables
     const cards = this.contentManager.getCards();
@@ -238,20 +179,14 @@ class App {
     // Update camera controls
     this.cameraControls.update();
     
-    // Update card billboards (always face camera)
-    this.contentManager.updateCardBillboards();
+    // Update card billboards (DISABLED for flat grid - perspective comes from camera)
+    // this.contentManager.updateCardBillboards();
     
     // Render scene
     this.scene.render();
     
     // Update performance monitor
     this.performanceMonitor.update();
-    
-    // #region agent log
-    if (this.animationId % 60 === 0) { // Log every 60 frames
-      fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:280',message:'Animate loop',data:{frame:this.animationId,cardCount:this.contentManager.getCards().length},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    }
-    // #endregion
   }
 
   showError(message) {
@@ -286,22 +221,12 @@ class App {
   }
 }
 
-// #region agent log
-fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:245',message:'DOM ready check',data:{readyState:document.readyState},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-// #endregion
-
 // Initialize app when DOM is ready
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', () => {
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:250',message:'DOMContentLoaded fired',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
     new App();
   });
 } else {
-  // #region agent log
-  fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'main.js:257',message:'DOM already ready',data:{},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-  // #endregion
   new App();
 }
 

@@ -18,7 +18,7 @@ export const CONFIG = {
   },
   
   camera: {
-    fov: 75,
+    fov: 75,  // Standard FOV for natural perspective distortion
     near: 0.1,
     far: 1000,
     position: { x: 0, y: 0, z: 0 }
@@ -70,8 +70,8 @@ export const CONFIG = {
       }
     },
     card: {
-      width: 100,  // Increased further for better visibility
-      height: 130, // Increased to maintain aspect ratio
+      width: 160,   // 90% of 2×2 grid cell width (leaves visible gaps for grid lines)
+      height: 86,   // 90% of 2×2 grid cell height (96.21 * 0.9 ≈ 86)
       hoverScale: 1.05,
       glowIntensity: 0.3,
       distanceFromSurface: 10

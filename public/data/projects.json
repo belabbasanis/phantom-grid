@@ -15,29 +15,18 @@
         "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=TechCo+Immersive+Brand",
         "tagline": "Reimagining digital presence for the AI age",
         "description": "A comprehensive digital transformation project that elevated TechCo's online presence through cutting-edge 3D web experiences and interactive storytelling.",
-        "challenge": "TechCo needed to stand out in a crowded market and communicate their innovative AI solutions in an engaging, memorable way that would resonate with enterprise decision-makers.",
-        "solution": "We created an immersive 3D web experience that brings their technology to life through interactive visualizations, seamless animations, and intuitive user journeys that make complex concepts accessible.",
-        "results": [
-          "150% increase in user engagement",
-          "2.5min average session duration",
-          "Featured on Awwwards Site of the Day",
-          "40% increase in qualified leads"
-        ],
+        "challenge": "TechCo needed to stand out in a crowded market and communicate their innovative AI solutions in an engaging, memorable way.",
+        "solution": "We created an immersive 3D web experience that brings their technology to life through interactive visualizations.",
+        "results": ["150% increase in user engagement", "2.5min average session duration", "Featured on Awwwards Site of the Day"],
         "gallery": [
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Homepage", "caption": "Homepage hero" },
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Product", "caption": "Product showcase" },
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Mobile", "caption": "Mobile experience" }
+          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Homepage", "caption": "Homepage hero" }
         ],
         "metadata": {
           "year": "2026",
-          "services": ["Web Design", "WebGL Development", "Brand Strategy", "UX Design"],
-          "technologies": ["Three.js", "React", "GSAP", "WebGL Shaders"]
+          "services": ["Web Design", "WebGL Development", "Brand Strategy"],
+          "technologies": ["Three.js", "React", "GSAP"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     },
     {
@@ -54,29 +43,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=EcoWear+Fashion",
         "tagline": "Building a brand identity for conscious fashion",
-        "description": "Complete brand identity system for a sustainable fashion startup, including logo design, color palette, typography, and brand guidelines.",
-        "challenge": "Create a visual identity that communicates both premium quality and environmental responsibility without appearing preachy or cheap.",
-        "solution": "We developed a sophisticated, minimalist brand system using earth tones and organic shapes, paired with clean typography that conveys both elegance and authenticity.",
-        "results": [
-          "90% positive brand recognition in user testing",
-          "Featured in Brand New showcase",
-          "200% increase in social media engagement",
-          "Successful seed funding round"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Logo", "caption": "Logo variations" },
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Applications", "caption": "Brand applications" }
-        ],
+        "description": "Complete brand identity system for a sustainable fashion startup.",
+        "challenge": "Create a visual identity that communicates both premium quality and environmental responsibility.",
+        "solution": "We developed a sophisticated, minimalist brand system using earth tones and organic shapes.",
+        "results": ["90% positive brand recognition", "Featured in Brand New showcase"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Brand Strategy", "Logo Design", "Visual Identity", "Brand Guidelines"],
-          "technologies": ["Illustrator", "Figma", "After Effects"]
+          "services": ["Brand Strategy", "Logo Design", "Visual Identity"],
+          "technologies": ["Illustrator", "Figma"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     },
     {
@@ -93,28 +70,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Velocity+Motors",
         "tagline": "High-octane motion design for electric vehicle launch",
-        "description": "60-second hero animation for the launch of Velocity's first fully electric sports car, combining 3D renders with dynamic typography.",
-        "challenge": "Capture the speed, innovation, and sustainability of electric vehicles in a way that appeals to performance car enthusiasts.",
-        "solution": "Created a high-energy motion piece that seamlessly blends photo-real 3D car renders with kinetic typography and electric-themed visual effects.",
-        "results": [
-          "10M+ views across platforms",
-          "Featured in Motion Design Awards",
-          "Contributed to 5,000 pre-orders in first week"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Opening", "caption": "Opening sequence" },
-          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Frames", "caption": "Key frames" }
-        ],
+        "description": "60-second hero animation for electric sports car launch.",
+        "challenge": "Capture speed, innovation, and sustainability in one piece.",
+        "solution": "High-energy motion piece blending 3D renders with kinetic typography.",
+        "results": ["10M+ views", "Featured in Motion Design Awards"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Motion Design", "3D Animation", "Sound Design"],
-          "technologies": ["Cinema 4D", "After Effects", "Octane Render"]
+          "services": ["Motion Design", "3D Animation"],
+          "technologies": ["Cinema 4D", "After Effects"]
         },
-        "links": {
-          "live": null,
-          "github": null,
-          "video": "https://vimeo.com/example"
-        }
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
       }
     },
     {
@@ -131,30 +97,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Museum+Interactive",
         "tagline": "Bringing art to life through interactive technology",
-        "description": "Large-scale interactive installation that allows museum visitors to explore artwork in 3D space using gesture controls and spatial audio.",
-        "challenge": "Make classical art more accessible and engaging for younger audiences while respecting the integrity of the original works.",
-        "solution": "Built a gesture-controlled 3D interface where visitors can navigate through high-resolution scans of paintings, revealing hidden details and artistic techniques.",
-        "results": [
-          "300% increase in exhibit engagement time",
-          "95% positive visitor feedback",
-          "Permanent installation approved",
-          "Award for Digital Innovation in Museums"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Installation", "caption": "Installation view" },
-          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Interaction", "caption": "User interaction" },
-          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Detail", "caption": "Detail exploration" }
-        ],
+        "description": "Large-scale interactive installation with gesture controls.",
+        "challenge": "Make classical art engaging for younger audiences.",
+        "solution": "Gesture-controlled 3D interface for exploring artwork.",
+        "results": ["300% increase in engagement", "Permanent installation approved"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["3D Development", "UX Design", "Spatial Audio", "Hardware Integration"],
-          "technologies": ["Unity", "Kinect SDK", "Custom Hardware", "Spatial Audio"]
+          "services": ["3D Development", "UX Design", "Spatial Audio"],
+          "technologies": ["Unity", "Kinect SDK"]
         },
-        "links": {
-          "live": null,
-          "github": null,
-          "video": "https://vimeo.com/example"
-        }
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
       }
     },
     {
@@ -171,29 +124,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Luxe+Boutique",
         "tagline": "Premium shopping experience for luxury fashion",
-        "description": "Complete redesign of e-commerce platform focusing on premium user experience, smooth animations, and conversion optimization.",
-        "challenge": "Create a shopping experience that matches the luxury of the products while maintaining excellent performance and accessibility.",
-        "solution": "Designed and developed a fast, elegant e-commerce platform with high-quality imagery, smooth micro-interactions, and streamlined checkout.",
-        "results": [
-          "65% increase in conversion rate",
-          "45% decrease in cart abandonment",
-          "Page load time under 2 seconds",
-          "98 Lighthouse performance score"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Listing", "caption": "Product listing" },
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Detail", "caption": "Product detail page" }
-        ],
+        "description": "Complete e-commerce platform redesign.",
+        "challenge": "Match luxury of products with digital experience.",
+        "solution": "Fast, elegant platform with smooth micro-interactions.",
+        "results": ["65% increase in conversion", "98 Lighthouse score"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Web Design", "Frontend Development", "UX Optimization"],
-          "technologies": ["Next.js", "Shopify", "GSAP", "Tailwind CSS"]
+          "services": ["Web Design", "Frontend Development"],
+          "technologies": ["Next.js", "Shopify", "GSAP"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     },
     {
@@ -210,29 +151,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Nexus+Financial",
         "tagline": "Modernizing a traditional financial institution",
-        "description": "Complete corporate rebrand for a 50-year-old financial services company, bringing their visual identity into the digital age.",
-        "challenge": "Update the brand to appeal to younger clients while maintaining trust and credibility with existing customers.",
-        "solution": "Created a fresh, approachable visual system that balances modern design trends with timeless professionalism.",
-        "results": [
-          "Brand perception improved by 45%",
-          "30% increase in millennial client acquisition",
-          "Successful rollout across 120 branches",
-          "Employee satisfaction with new brand: 92%"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Logo", "caption": "Logo evolution" },
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Collateral", "caption": "Brand collateral" }
-        ],
+        "description": "Complete corporate rebrand for 50-year-old company.",
+        "challenge": "Update brand while maintaining trust.",
+        "solution": "Fresh visual system balancing modern and timeless.",
+        "results": ["45% improvement in brand perception", "92% employee satisfaction"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Brand Strategy", "Visual Identity", "Collateral Design"],
-          "technologies": ["Illustrator", "InDesign", "Figma"]
+          "services": ["Brand Strategy", "Visual Identity"],
+          "technologies": ["Illustrator", "Figma"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     },
     {
@@ -249,29 +178,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Soundwave+Festival",
         "tagline": "Energetic motion graphics for summer music festival",
-        "description": "Series of promotional videos for annual music festival, featuring dynamic typography, vibrant colors, and artist lineup reveals.",
-        "challenge": "Create shareable social content that captures the energy of live music and drives ticket sales.",
-        "solution": "Developed a flexible motion system with audio-reactive elements, allowing quick creation of multiple video variants.",
-        "results": [
-          "15M+ social media impressions",
-          "Festival sold out 2 weeks early",
-          "120% increase in social engagement",
-          "Content reused for 3 consecutive years"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Promo", "caption": "Main promo" },
-          { "url": "https://placehold.co/800x600/1a2e1a/00ff88?text=Artists", "caption": "Artist reveals" }
-        ],
+        "description": "Series of promotional videos with audio-reactive elements.",
+        "challenge": "Create shareable content that drives ticket sales.",
+        "solution": "Flexible motion system with audio-reactive elements.",
+        "results": ["15M+ impressions", "Sold out 2 weeks early"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Motion Design", "Social Media Content", "Audio Design"],
-          "technologies": ["After Effects", "Premiere Pro", "Illustrator"]
+          "services": ["Motion Design", "Social Media Content"],
+          "technologies": ["After Effects", "Premiere Pro"]
         },
-        "links": {
-          "live": null,
-          "github": null,
-          "video": "https://vimeo.com/example"
-        }
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
       }
     },
     {
@@ -288,29 +205,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=VR+Simulation",
         "tagline": "Immersive VR training for industrial safety",
-        "description": "Virtual reality training application for industrial workers, simulating hazardous scenarios in a safe, controlled environment.",
-        "challenge": "Create realistic simulations that effectively train workers while being comfortable to use for extended periods.",
-        "solution": "Built an engaging VR application with photorealistic environments, physics-based interactions, and comprehensive performance tracking.",
-        "results": [
-          "95% knowledge retention vs 60% traditional training",
-          "Zero training-related injuries in pilot program",
-          "Deployed across 50+ facilities",
-          "ROI achieved in 6 months"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Training", "caption": "Training scenario" },
-          { "url": "https://placehold.co/800x600/2e1a2e/ff00ff?text=Assessment", "caption": "Assessment module" }
-        ],
+        "description": "Virtual reality training for industrial workers.",
+        "challenge": "Create realistic simulations for extended use.",
+        "solution": "Photorealistic VR with physics-based interactions.",
+        "results": ["95% knowledge retention", "Deployed across 50+ facilities"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["VR Development", "3D Modeling", "UX Design", "Training Design"],
-          "technologies": ["Unity", "Oculus SDK", "Blender", "C#"]
+          "services": ["VR Development", "3D Modeling", "UX Design"],
+          "technologies": ["Unity", "Oculus SDK", "Blender"]
         },
-        "links": {
-          "live": null,
-          "github": null,
-          "video": "https://vimeo.com/example"
-        }
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
       }
     },
     {
@@ -327,29 +232,17 @@
       "details": {
         "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Portfolio+Platform",
         "tagline": "Professional portfolio platform for creatives",
-        "description": "Web platform that allows creative professionals to build beautiful portfolio websites with no coding required.",
-        "challenge": "Make professional web design accessible to creatives without technical skills, while maintaining design quality.",
-        "solution": "Created an intuitive drag-and-drop builder with professionally designed templates and smart layout algorithms.",
-        "results": [
-          "10,000+ portfolios created in first 3 months",
-          "4.8/5 user satisfaction rating",
-          "Featured in Product Hunt top 5",
-          "85% user retention rate"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Interface", "caption": "Platform interface" },
-          { "url": "https://placehold.co/800x600/1a1a2e/0066ff?text=Templates", "caption": "Template gallery" }
-        ],
+        "description": "Web platform for building portfolio websites with no code.",
+        "challenge": "Make professional web design accessible to non-technical creatives.",
+        "solution": "Intuitive drag-and-drop builder with professional templates.",
+        "results": ["10,000+ portfolios created", "4.8/5 satisfaction rating"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Web Application", "UX Design", "Frontend Development"],
-          "technologies": ["React", "Node.js", "PostgreSQL", "AWS"]
+          "services": ["Web Application", "UX Design"],
+          "technologies": ["React", "Node.js", "PostgreSQL"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     },
     {
@@ -365,30 +258,828 @@
       },
       "details": {
         "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=NexGen+AI+Brand",
-        "tagline": "Building brand identity for AI startup from ground up",
-        "description": "Complete brand development for AI technology startup, from naming and logo design to full brand guidelines and launch materials.",
-        "challenge": "Create a brand that communicates cutting-edge technology while being approachable and trustworthy for enterprise clients.",
-        "solution": "Developed a sophisticated brand system with tech-inspired visuals balanced by human-centric messaging and accessible design.",
-        "results": [
-          "Successfully launched at TechCrunch Disrupt",
-          "$5M seed funding secured",
-          "Featured in Fast Company",
-          "100+ enterprise clients in year one"
-        ],
-        "gallery": [
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Identity", "caption": "Brand identity" },
-          { "url": "https://placehold.co/800x600/2e1a1a/ff6b00?text=Marketing", "caption": "Marketing materials" }
-        ],
+        "tagline": "Building brand identity for AI startup",
+        "description": "Complete brand development from naming to launch materials.",
+        "challenge": "Communicate cutting-edge technology while being approachable.",
+        "solution": "Sophisticated brand with tech visuals and human messaging.",
+        "results": ["$5M seed funding secured", "100+ enterprise clients"],
+        "gallery": [],
         "metadata": {
           "year": "2025",
-          "services": ["Naming", "Brand Strategy", "Visual Identity", "Launch Campaign"],
-          "technologies": ["Illustrator", "Figma", "Photoshop"]
+          "services": ["Naming", "Brand Strategy", "Visual Identity"],
+          "technologies": ["Illustrator", "Figma"]
         },
-        "links": {
-          "live": "https://example.com",
-          "github": null,
-          "video": null
-        }
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-011",
+      "title": "Healthcare App Design",
+      "client": "MediCare Plus",
+      "category": "web",
+      "featured": false,
+      "date": "2025-03-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=MediCare+App",
+        "alt": "MediCare Plus app"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Healthcare+App",
+        "tagline": "Simplifying healthcare management",
+        "description": "Mobile-first web app for appointments and health records.",
+        "challenge": "Make healthcare accessible for elderly users.",
+        "solution": "Large, clear interface with voice control.",
+        "results": ["85% elderly user adoption", "4.7/5 rating"],
+        "gallery": [],
+        "metadata": {
+          "year": "2025",
+          "services": ["UX Design", "Mobile Development"],
+          "technologies": ["React Native", "Node.js"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-012",
+      "title": "Restaurant Identity",
+      "client": "Fusion Kitchen",
+      "category": "branding",
+      "featured": false,
+      "date": "2025-02-28",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Fusion+Brand",
+        "alt": "Fusion Kitchen brand"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Restaurant+Brand",
+        "tagline": "Modern identity for fusion cuisine",
+        "description": "Complete branding for upscale fusion restaurant.",
+        "challenge": "Blend diverse cultural elements cohesively.",
+        "solution": "Modern, minimalist design with cultural accents.",
+        "results": ["90% brand recognition", "Fully booked for 3 months"],
+        "gallery": [],
+        "metadata": {
+          "year": "2025",
+          "services": ["Branding", "Menu Design", "Environmental Design"],
+          "technologies": ["Illustrator", "InDesign"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-013",
+      "title": "Social Media Campaign",
+      "client": "EcoLife",
+      "category": "motion",
+      "featured": false,
+      "date": "2025-01-20",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=EcoLife+Motion",
+        "alt": "EcoLife campaign"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Social+Campaign",
+        "tagline": "Animated content for environmental awareness",
+        "description": "Short-form videos for sustainability campaign.",
+        "challenge": "Make environmental issues engaging for youth.",
+        "solution": "Fun, colorful animations with actionable tips.",
+        "results": ["20M+ views", "500K engagement actions"],
+        "gallery": [],
+        "metadata": {
+          "year": "2025",
+          "services": ["Motion Design", "Copywriting"],
+          "technologies": ["After Effects", "Illustrator"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-014",
+      "title": "Game UI/UX Design",
+      "client": "Indie Game Studio",
+      "category": "3d",
+      "featured": false,
+      "date": "2024-12-10",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Game+UI",
+        "alt": "Game interface"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Game+Interface",
+        "tagline": "Immersive UI for sci-fi game",
+        "description": "Complete UI/UX design for space exploration game.",
+        "challenge": "Balance information density with immersion.",
+        "solution": "Holographic-style interface with context-aware displays.",
+        "results": ["Featured on IGN", "100K+ downloads first week"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["UI Design", "UX Design", "Implementation"],
+          "technologies": ["Unity", "C#", "Figma"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-015",
+      "title": "SaaS Dashboard",
+      "client": "DataFlow Analytics",
+      "category": "web",
+      "featured": false,
+      "date": "2024-11-05",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=DataFlow+UI",
+        "alt": "Analytics dashboard"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=SaaS+Dashboard",
+        "tagline": "Enterprise analytics platform",
+        "description": "Comprehensive dashboard for data visualization.",
+        "challenge": "Present complex data in accessible format.",
+        "solution": "Modular dashboard with interactive visualizations.",
+        "results": ["40% faster decisions", "95% satisfaction"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["UX Design", "Data Visualization"],
+          "technologies": ["React", "D3.js", "TypeScript"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-016",
+      "title": "Luxury Hotel Website",
+      "client": "Grandeur Resorts",
+      "category": "web",
+      "featured": false,
+      "date": "2024-10-22",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=Luxury+Hotel",
+        "alt": "Luxury hotel website"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Grandeur+Resorts",
+        "tagline": "Elevated digital experience for luxury hospitality",
+        "description": "Immersive website with virtual tours and seamless booking.",
+        "challenge": "Capture the luxury experience online.",
+        "solution": "360° tours with elegant booking flow.",
+        "results": ["85% increase in bookings", "Featured in CSS Design Awards"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Web Design", "Virtual Tours", "UX Design"],
+          "technologies": ["Next.js", "Three.js", "Stripe"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-017",
+      "title": "Fintech App Branding",
+      "client": "PaySmart",
+      "category": "branding",
+      "featured": false,
+      "date": "2024-09-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=PaySmart",
+        "alt": "PaySmart branding"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Fintech+Brand",
+        "tagline": "Trustworthy brand for mobile payments",
+        "description": "Complete brand identity for fintech startup.",
+        "challenge": "Build trust in new payment platform.",
+        "solution": "Clean, secure-feeling brand with vibrant accents.",
+        "results": ["1M+ users in 6 months", "Featured in TechCrunch"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Brand Strategy", "Visual Identity", "App Design"],
+          "technologies": ["Figma", "Illustrator"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-018",
+      "title": "Documentary Title Sequence",
+      "client": "Nature Films",
+      "category": "motion",
+      "featured": false,
+      "date": "2024-08-30",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=Documentary",
+        "alt": "Documentary titles"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Title+Sequence",
+        "tagline": "Cinematic opening for nature documentary",
+        "description": "90-second title sequence with aerial footage integration.",
+        "challenge": "Match the grandeur of nature footage.",
+        "solution": "Elegant typography with organic transitions.",
+        "results": ["Emmy nomination", "Festival winner"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Motion Design", "Title Design", "Compositing"],
+          "technologies": ["After Effects", "Cinema 4D"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-019",
+      "title": "AR Shopping Experience",
+      "client": "FurnitureNow",
+      "category": "3d",
+      "featured": false,
+      "date": "2024-07-18",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=AR+Shopping",
+        "alt": "AR furniture app"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=AR+Experience",
+        "tagline": "Try before you buy with augmented reality",
+        "description": "AR app for visualizing furniture in your space.",
+        "challenge": "Accurate scale and lighting in AR.",
+        "solution": "Advanced AR with real-time lighting adaptation.",
+        "results": ["70% reduction in returns", "App Store Featured"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["AR Development", "3D Modeling", "App Design"],
+          "technologies": ["ARKit", "Unity", "Blender"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-020",
+      "title": "Real Estate Platform",
+      "client": "HomeHub",
+      "category": "web",
+      "featured": false,
+      "date": "2024-06-12",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=HomeHub",
+        "alt": "Real estate platform"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Real+Estate",
+        "tagline": "Modern property search and discovery",
+        "description": "Full-featured real estate marketplace with 3D tours.",
+        "challenge": "Simplify complex property search.",
+        "solution": "Smart filters with map-based browsing.",
+        "results": ["50K+ active users", "2.5M property views/month"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Web Development", "UX Design", "3D Tours"],
+          "technologies": ["React", "Node.js", "Mapbox"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-021",
+      "title": "Craft Beer Label Design",
+      "client": "Hopyard Brewery",
+      "category": "branding",
+      "featured": false,
+      "date": "2024-05-20",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Beer+Labels",
+        "alt": "Beer label designs"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Brewery+Labels",
+        "tagline": "Distinctive packaging for craft beer",
+        "description": "Complete label system for seasonal beer collection.",
+        "challenge": "Stand out on crowded store shelves.",
+        "solution": "Bold illustrations with consistent brand system.",
+        "results": ["200% sales increase", "Design award winner"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Package Design", "Illustration", "Brand System"],
+          "technologies": ["Illustrator", "Photoshop"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-022",
+      "title": "App Launch Video",
+      "client": "FitTrack",
+      "category": "motion",
+      "featured": false,
+      "date": "2024-04-08",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=App+Launch",
+        "alt": "App launch video"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=FitTrack+Launch",
+        "tagline": "Energetic promo for fitness app launch",
+        "description": "30-second explainer with phone mockups and animations.",
+        "challenge": "Explain app benefits in 30 seconds.",
+        "solution": "Fast-paced motion with clear messaging.",
+        "results": ["5M+ views", "50K app downloads first week"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Motion Design", "Video Editing", "Copywriting"],
+          "technologies": ["After Effects", "Illustrator"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-023",
+      "title": "Architectural Visualization",
+      "client": "Metro Developments",
+      "category": "3d",
+      "featured": false,
+      "date": "2024-03-25",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=ArchViz",
+        "alt": "Architectural rendering"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Architecture",
+        "tagline": "Photorealistic renders for luxury development",
+        "description": "Exterior and interior visualizations for pre-sales.",
+        "challenge": "Convince buyers with realistic previews.",
+        "solution": "Photorealistic renders with lifestyle context.",
+        "results": ["90% pre-sale rate", "Featured in Archdaily"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["3D Rendering", "Visualization", "Animation"],
+          "technologies": ["3ds Max", "V-Ray", "Photoshop"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-024",
+      "title": "Online Learning Platform",
+      "client": "EduTech Academy",
+      "category": "web",
+      "featured": false,
+      "date": "2024-02-14",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=EduTech",
+        "alt": "Learning platform"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Learning+Platform",
+        "tagline": "Engaging platform for online education",
+        "description": "Complete LMS with video streaming and progress tracking.",
+        "challenge": "Keep students engaged in online format.",
+        "solution": "Gamified learning with social features.",
+        "results": ["95% completion rate", "4.9/5 student rating"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Web Development", "UX Design", "Video Platform"],
+          "technologies": ["React", "Node.js", "AWS"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-025",
+      "title": "Coffee Shop Branding",
+      "client": "Urban Roasters",
+      "category": "branding",
+      "featured": false,
+      "date": "2024-01-30",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Coffee+Brand",
+        "alt": "Coffee shop branding"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Urban+Roasters",
+        "tagline": "Contemporary identity for artisan coffee",
+        "description": "Complete branding for specialty coffee shop chain.",
+        "challenge": "Balance artisan quality with scalability.",
+        "solution": "Flexible brand system with handcrafted details.",
+        "results": ["Expanded to 10 locations", "Instagram: 50K followers"],
+        "gallery": [],
+        "metadata": {
+          "year": "2024",
+          "services": ["Branding", "Packaging", "Environmental Design"],
+          "technologies": ["Illustrator", "InDesign"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-026",
+      "title": "Explainer Animation Series",
+      "client": "ScienceNow",
+      "category": "motion",
+      "featured": false,
+      "date": "2023-12-18",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=Science+Series",
+        "alt": "Explainer animations"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Explainer+Series",
+        "tagline": "Educational animations for complex topics",
+        "description": "Series of 2-minute explainers on science topics.",
+        "challenge": "Make complex science accessible and fun.",
+        "solution": "Character-based animations with clear infographics.",
+        "results": ["25M+ total views", "Used in 1000+ classrooms"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Motion Design", "Illustration", "Script Writing"],
+          "technologies": ["After Effects", "Illustrator"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-027",
+      "title": "Product Configurator",
+      "client": "CustomTech",
+      "category": "3d",
+      "featured": false,
+      "date": "2023-11-22",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Configurator",
+        "alt": "3D product configurator"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Product+Config",
+        "tagline": "Interactive 3D customization tool",
+        "description": "Real-time 3D configurator for custom products.",
+        "challenge": "Real-time rendering with unlimited options.",
+        "solution": "Optimized WebGL with modular 3D system.",
+        "results": ["60% increase in custom orders", "3x engagement time"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["3D Development", "WebGL", "UX Design"],
+          "technologies": ["Three.js", "React", "Blender"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-028",
+      "title": "News Portal Redesign",
+      "client": "Daily Tribune",
+      "category": "web",
+      "featured": false,
+      "date": "2023-10-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=News+Portal",
+        "alt": "News website"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Tribune+Redesign",
+        "tagline": "Modern news experience for digital age",
+        "description": "Complete redesign of news portal with personalization.",
+        "challenge": "Increase engagement and reduce bounce rate.",
+        "solution": "Personalized feed with improved readability.",
+        "results": ["45% increase in pageviews", "3min avg. session"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Web Design", "Frontend Development", "CMS"],
+          "technologies": ["Next.js", "Tailwind", "Contentful"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-029",
+      "title": "Music Album Artwork",
+      "client": "Electric Dreams",
+      "category": "branding",
+      "featured": false,
+      "date": "2023-09-08",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Album+Art",
+        "alt": "Album artwork"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Music+Artwork",
+        "tagline": "Visual identity for electronic music album",
+        "description": "Album cover and promotional materials for LP release.",
+        "challenge": "Capture the album's sonic aesthetic visually.",
+        "solution": "Surreal digital collage with vibrant colors.",
+        "results": ["Spotify Featured", "100K+ streams first month"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Album Art", "Digital Design", "Print Design"],
+          "technologies": ["Photoshop", "Illustrator"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-030",
+      "title": "Product Demo Animation",
+      "client": "SmartHome Inc",
+      "category": "motion",
+      "featured": false,
+      "date": "2023-08-25",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=Product+Demo",
+        "alt": "Product demo video"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=SmartHome+Demo",
+        "tagline": "Sleek product demo for smart devices",
+        "description": "45-second product demo with 3D renders.",
+        "challenge": "Show product ecosystem working together.",
+        "solution": "Seamless transitions between device interactions.",
+        "results": ["Used in CES presentation", "8M+ views"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Motion Design", "3D Animation", "Product Visualization"],
+          "technologies": ["Cinema 4D", "After Effects", "Octane"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-031",
+      "title": "Virtual Showroom",
+      "client": "AutoLux Motors",
+      "category": "3d",
+      "featured": false,
+      "date": "2023-07-12",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Virtual+Show",
+        "alt": "Virtual showroom"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Auto+Showroom",
+        "tagline": "Interactive 3D car showroom experience",
+        "description": "Virtual showroom for exploring luxury vehicles.",
+        "challenge": "Recreate dealership experience online.",
+        "solution": "Photorealistic 3D with 360° views and configuration.",
+        "results": ["30% of sales from virtual tours", "International reach"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["3D Development", "Virtual Tours", "WebGL"],
+          "technologies": ["Three.js", "React", "Unreal Engine"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-032",
+      "title": "Booking Platform",
+      "client": "QuickReserve",
+      "category": "web",
+      "featured": false,
+      "date": "2023-06-20",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=QuickReserve",
+        "alt": "Booking platform"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Booking+System",
+        "tagline": "Fast and intuitive booking experience",
+        "description": "Multi-vendor booking platform for services.",
+        "challenge": "Simplify complex booking workflows.",
+        "solution": "Smart calendar with instant availability.",
+        "results": ["100K+ bookings/month", "15K businesses onboarded"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Web Application", "UX Design", "Payment Integration"],
+          "technologies": ["Vue.js", "Laravel", "Stripe"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-033",
+      "title": "Non-Profit Rebrand",
+      "client": "Ocean Guardians",
+      "category": "branding",
+      "featured": false,
+      "date": "2023-05-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Ocean+Brand",
+        "alt": "Non-profit branding"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Ocean+Guardians",
+        "tagline": "Refreshed identity for marine conservation",
+        "description": "Complete rebrand for ocean conservation non-profit.",
+        "challenge": "Modernize while honoring 30-year legacy.",
+        "solution": "Ocean-inspired visuals with contemporary approach.",
+        "results": ["40% increase in donations", "3x volunteer applications"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Brand Strategy", "Visual Identity", "Campaign Design"],
+          "technologies": ["Illustrator", "Figma", "InDesign"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-034",
+      "title": "UI Animation Library",
+      "client": "DesignSys Co",
+      "category": "motion",
+      "featured": false,
+      "date": "2023-04-28",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=UI+Animations",
+        "alt": "UI animation library"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Animation+Library",
+        "tagline": "Micro-interactions for design system",
+        "description": "Complete library of UI animations and transitions.",
+        "challenge": "Create cohesive motion language.",
+        "solution": "Systematic approach with timing standards.",
+        "results": ["Adopted by 50+ projects", "Open-sourced: 10K stars"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Motion Design", "UI Design", "Documentation"],
+          "technologies": ["After Effects", "Lottie", "Figma"]
+        },
+        "links": { "live": null, "github": "https://github.com/example", "video": null }
+      }
+    },
+    {
+      "id": "project-035",
+      "title": "Flight Simulator Module",
+      "client": "AeroTech Training",
+      "category": "3d",
+      "featured": false,
+      "date": "2023-03-10",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Flight+Sim",
+        "alt": "Flight simulator"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Flight+Training",
+        "tagline": "Realistic cockpit simulation for pilot training",
+        "description": "High-fidelity flight simulator module.",
+        "challenge": "Match real aircraft systems precisely.",
+        "solution": "Accurate physics with realistic visuals.",
+        "results": ["FAA approved", "Used by 20+ flight schools"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["3D Development", "Simulation", "Physics Programming"],
+          "technologies": ["Unreal Engine", "C++", "Custom Hardware"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-036",
+      "title": "Food Delivery App",
+      "client": "FreshBites",
+      "category": "web",
+      "featured": false,
+      "date": "2023-02-22",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=FreshBites",
+        "alt": "Food delivery app"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Food+Delivery",
+        "tagline": "Fresh food delivery with real-time tracking",
+        "description": "Mobile app for healthy meal delivery service.",
+        "challenge": "Compete in saturated food delivery market.",
+        "solution": "Focus on health, with nutrition tracking.",
+        "results": ["200K+ active users", "4.8/5 rating", "Series A funded"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["App Design", "UX Design", "Brand Design"],
+          "technologies": ["React Native", "Node.js", "MongoDB"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-037",
+      "title": "Fashion Brand Identity",
+      "client": "Ethereal Threads",
+      "category": "branding",
+      "featured": false,
+      "date": "2023-01-18",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a1a/ff6b00?text=Fashion+Brand",
+        "alt": "Fashion branding"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a1a/ff6b00?text=Ethereal+Threads",
+        "tagline": "Dreamy identity for avant-garde fashion",
+        "description": "Complete brand system for emerging fashion label.",
+        "challenge": "Stand out in competitive fashion market.",
+        "solution": "Ethereal visuals with bold typography.",
+        "results": ["Fashion Week debut", "Featured in Vogue", "Sold in 30 boutiques"],
+        "gallery": [],
+        "metadata": {
+          "year": "2023",
+          "services": ["Branding", "Lookbook Design", "Packaging"],
+          "technologies": ["Illustrator", "InDesign", "Photoshop"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-038",
+      "title": "Conference Opening Titles",
+      "client": "DevCon 2023",
+      "category": "motion",
+      "featured": false,
+      "date": "2022-12-05",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a2e1a/00ff88?text=DevCon",
+        "alt": "Conference titles"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a2e1a/00ff88?text=Conference+Open",
+        "tagline": "High-energy opening for tech conference",
+        "description": "2-minute opening sequence for developer conference.",
+        "challenge": "Set energetic tone for 3-day event.",
+        "solution": "Code-inspired visuals with dynamic transitions.",
+        "results": ["5,000+ attendees hyped", "Viral on Twitter"],
+        "gallery": [],
+        "metadata": {
+          "year": "2022",
+          "services": ["Motion Design", "Visual Effects", "Sound Design"],
+          "technologies": ["After Effects", "Cinema 4D"]
+        },
+        "links": { "live": null, "github": null, "video": "https://vimeo.com/example" }
+      }
+    },
+    {
+      "id": "project-039",
+      "title": "Metaverse Experience",
+      "client": "VirtualWorlds Inc",
+      "category": "3d",
+      "featured": false,
+      "date": "2022-11-20",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/2e1a2e/ff00ff?text=Metaverse",
+        "alt": "Metaverse environment"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/2e1a2e/ff00ff?text=Virtual+World",
+        "tagline": "Immersive social space in the metaverse",
+        "description": "Custom 3D environment for virtual events.",
+        "challenge": "Create engaging space for virtual gatherings.",
+        "solution": "Interactive environment with social features.",
+        "results": ["10K+ concurrent users", "50+ events hosted"],
+        "gallery": [],
+        "metadata": {
+          "year": "2022",
+          "services": ["3D World Design", "Virtual Events", "Social Features"],
+          "technologies": ["Unity", "Photon", "Blender"]
+        },
+        "links": { "live": null, "github": null, "video": null }
+      }
+    },
+    {
+      "id": "project-040",
+      "title": "Crypto Wallet Interface",
+      "client": "SecureChain",
+      "category": "web",
+      "featured": false,
+      "date": "2022-10-15",
+      "thumbnail": {
+        "url": "https://placehold.co/280x360/1a1a2e/0066ff?text=Crypto+Wallet",
+        "alt": "Crypto wallet UI"
+      },
+      "details": {
+        "hero": "https://placehold.co/1200x600/1a1a2e/0066ff?text=Secure+Wallet",
+        "tagline": "Secure and intuitive crypto wallet",
+        "description": "Web3 wallet interface with enhanced security.",
+        "challenge": "Make crypto accessible for non-technical users.",
+        "solution": "Clear visualizations with security best practices.",
+        "results": ["500K+ wallets created", "Zero security breaches"],
+        "gallery": [],
+        "metadata": {
+          "year": "2022",
+          "services": ["UI Design", "UX Design", "Frontend Development"],
+          "technologies": ["React", "Web3.js", "TypeScript"]
+        },
+        "links": { "live": "https://example.com", "github": null, "video": null }
       }
     }
   ]

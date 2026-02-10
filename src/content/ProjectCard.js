@@ -16,36 +16,35 @@ export class ProjectCard {
   }
 
   createCard() {
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'ProjectCard.js:20',message:'Creating card',data:{projectId:this.project.id,position:this.position,category:this.category},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
-    
     // Create plane geometry for the card
     const geometry = new THREE.PlaneGeometry(
       CONFIG.content.card.width,
       CONFIG.content.card.height
     );
 
-    // Create material (will set texture later when loaded)
-    this.material = new THREE.MeshStandardMaterial({
+    // Create material - transparent to show grid behind
+    this.material = new THREE.MeshBasicMaterial({
       color: 0xffffff,
       transparent: true,
-      opacity: 0.95,
-      roughness: 0.3,
-      metalness: 0.1,
-      emissive: CONFIG.content.categories[this.category]?.color || 0x000000,
-      emissiveIntensity: 0,
-      side: THREE.DoubleSide
+      opacity: 1,
+      side: THREE.DoubleSide,
+      alphaTest: 0.1  // Discard fully transparent pixels
     });
 
     this.mesh = new THREE.Mesh(geometry, this.material);
     
-    // Position the card
+    // Position card on sphere surface
     this.mesh.position.set(
       this.position.x,
       this.position.y,
       this.position.z
     );
+
+    // Orient card tangent to sphere surface - this creates perspective distortion
+    // Card faces outward from center (0,0,0) toward its position
+    this.mesh.lookAt(0, 0, 0);
+    // Flip 180° so front faces the camera at origin
+    this.mesh.rotateY(Math.PI);
 
     // Store reference to project data
     this.mesh.userData = {
@@ -59,11 +58,8 @@ export class ProjectCard {
   }
 
   setTexture(texture) {
-    // #region agent log
-    fetch('http://127.0.0.1:7242/ingest/c5e7c534-6863-4621-a682-ddbb754fcdb3',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'ProjectCard.js:50',message:'Texture set',data:{projectId:this.project.id,hasTexture:!!texture},timestamp:Date.now(),runId:'initial',hypothesisId:'C'})}).catch(()=>{});
-    // #endregion
-    
     this.material.map = texture;
+    this.material.emissive = 0x000000; // Remove emissive since texture has text
     this.material.needsUpdate = true;
   }
 
@@ -76,8 +72,8 @@ export class ProjectCard {
     this.isHovered = hovered;
     this.targetScale = hovered ? CONFIG.content.card.hoverScale : this.originalScale;
     
-    // Update emissive intensity for glow effect
-    this.material.emissiveIntensity = hovered ? CONFIG.content.card.glowIntensity : 0;
+    // Subtle brightness boost on hover
+    this.material.emissiveIntensity = hovered ? 0.1 : 0;
   }
 
   update() {

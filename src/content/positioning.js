@@ -74,38 +74,51 @@ export function groupByCategory(projects) {
 }
 
 /**
- * Position projects in clustered layout
+ * Position projects aligned to grid cells on sphere surface
+ * Each card occupies exactly 2x2 grid cells for clean alignment
  */
 export function positionProjects(projects) {
   const positions = [];
-  const categories = groupByCategory(projects);
+  const radius = CONFIG.sphere.radius - CONFIG.content.card.distanceFromSurface;
   
-  // Position each category cluster
-  for (const [category, items] of Object.entries(categories)) {
-    const categoryConfig = CONFIG.content.categories[category];
+  // Grid cell calculations based on sphere segments (32x32)
+  const horizontalSegments = CONFIG.sphere.segments.horizontal;
+  const verticalSegments = CONFIG.sphere.segments.vertical;
+  
+  // Angular size of one grid cell
+  const cellAngleH = (2 * Math.PI) / horizontalSegments; // 11.25° per cell
+  const cellAngleV = Math.PI / verticalSegments; // 5.625° per cell
+  
+  // Each card occupies 2x2 grid cells
+  const cardAngleH = cellAngleH * 2; // 22.5°
+  const cardAngleV = cellAngleV * 2; // 11.25°
+  
+  // Grid layout - how many cards can fit
+  const cols = 8; // Cards per row
+  const rows = Math.ceil(projects.length / cols);
+  
+  projects.forEach((project, i) => {
+    const col = i % cols;
+    const row = Math.floor(i / cols);
     
-    if (!categoryConfig) {
-      console.warn(`No configuration found for category: ${category}`);
-      continue;
-    }
-
-    const zoneCenter = categoryConfig.position;
-    const zonePositions = fibonacciSphereZone(
-      items.length,
-      CONFIG.sphere.radius - CONFIG.content.card.distanceFromSurface,
-      zoneCenter,
-      CONFIG.content.zoneSpread
-    );
-
-    items.forEach((project, index) => {
-      positions.push({
-        project,
-        position: zonePositions[index],
-        category
-      });
+    // Calculate position aligned to grid (centered on 2x2 block)
+    // Start from center and place in grid pattern
+    const theta = (col - (cols - 1) / 2) * cardAngleH;
+    const phi = Math.PI / 2 - (row - (rows - 1) / 2) * cardAngleV;
+    
+    // Convert spherical to Cartesian coordinates
+    const x = radius * Math.sin(phi) * Math.sin(theta);
+    const y = radius * Math.cos(phi);
+    const z = -radius * Math.sin(phi) * Math.cos(theta);
+    
+    positions.push({
+      project,
+      position: { x, y, z },
+      category: project.category,
+      gridCell: { col, row } // Store grid position for reference
     });
-  }
-
+  });
+  
   return positions;
 }
 
